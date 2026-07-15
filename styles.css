@@ -87,23 +87,20 @@ body{
     margin-bottom:30px;
 }
 
-.plan-text{
-
-    display:flex;
-
-    align-items:center;
-
-    gap:15px;
+.plan-text {
+    display: flex;
+    align-items: center;
+    gap: 15px;
 }
 
-.plan-text h4{
-
-    color:hsl(223,47%,23%);
+.plan-text h3 {
+    color: hsl(223, 47%, 23%);
+    font-size: 16px;
+    margin-right: auto;
 }
 
-.plan-text p{
-
-    color:hsl(224,23%,55%);
+.plan-text p {
+    color: hsl(224, 23%, 55%);
 }
 
 .change-link a{
